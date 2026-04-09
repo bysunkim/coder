@@ -9,6 +9,7 @@ python severance_chatbot.py
 ```
 
 화면(UI) 버전은 `chat_calculator.html` 파일을 브라우저에서 열면 됩니다.
+Vercel 배포 시에는 루트 진입 파일 `index.html`이 자동으로 `chat_calculator.html`로 이동시킵니다.
 
 ## 입력 방식
 
